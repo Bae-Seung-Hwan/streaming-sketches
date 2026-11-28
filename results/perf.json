@@ -1,0 +1,299 @@
+{
+ "time": [
+  {
+   "group": "baseline",
+   "stream": "pair",
+   "label": "baseline (read+parse only)",
+   "time_s": 0.2522649889999684,
+   "throughput": 3964914.0531353136,
+   "mem_bytes": 0,
+   "peak_bytes": 0
+  },
+  {
+   "group": "baseline",
+   "stream": "movie",
+   "label": "baseline (read+parse only)",
+   "time_s": 0.24828759599995465,
+   "throughput": 4028429.1930563566,
+   "mem_bytes": 0,
+   "peak_bytes": 0
+  },
+  {
+   "group": "bloom",
+   "stream": "pair",
+   "label": "Exact set",
+   "time_s": 0.6469667470000786,
+   "throughput": 1545997.5410449936,
+   "mem_bytes": 83116358,
+   "peak_bytes": 83131392,
+   "nominal_bytes": null
+  },
+  {
+   "group": "bloom",
+   "stream": "pair",
+   "label": "Bloom p=1% (m=9.59M,k=7)",
+   "time_s": 2.038934152000138,
+   "throughput": 490554.8318070118,
+   "mem_bytes": 1198875,
+   "peak_bytes": 1222007,
+   "nominal_bytes": 1198383
+  },
+  {
+   "group": "bloom_k",
+   "stream": "pair",
+   "label": "Bloom m=10n k=1",
+   "time_s": 0.7256220709998615,
+   "throughput": 1378415.8999212566,
+   "mem_bytes": 1250690,
+   "peak_bytes": 1273694,
+   "nominal_bytes": 1250262
+  },
+  {
+   "group": "bloom_k",
+   "stream": "pair",
+   "label": "Bloom m=10n k=3",
+   "time_s": 1.2179681449999862,
+   "throughput": 821211.1327427297,
+   "mem_bytes": 1250626,
+   "peak_bytes": 1273622,
+   "nominal_bytes": 1250262
+  },
+  {
+   "group": "bloom_k",
+   "stream": "pair",
+   "label": "Bloom m=10n k=5",
+   "time_s": 1.682148718999997,
+   "throughput": 594602.0043903156,
+   "mem_bytes": 1250578,
+   "peak_bytes": 1273574,
+   "nominal_bytes": 1250262
+  },
+  {
+   "group": "bloom_k",
+   "stream": "pair",
+   "label": "Bloom m=10n k=7",
+   "time_s": 2.238268627000025,
+   "throughput": 446867.27407719183,
+   "mem_bytes": 1250578,
+   "peak_bytes": 1273574,
+   "nominal_bytes": 1250262
+  },
+  {
+   "group": "bloom_k",
+   "stream": "pair",
+   "label": "Bloom m=10n k=10",
+   "time_s": 2.523612066999931,
+   "throughput": 396340.23512538045,
+   "mem_bytes": 1250578,
+   "peak_bytes": 1273574,
+   "nominal_bytes": 1250262
+  },
+  {
+   "group": "bloom_k",
+   "stream": "pair",
+   "label": "Bloom m=10n k=14",
+   "time_s": 3.319491651999897,
+   "throughput": 301313.90732596157,
+   "mem_bytes": 1250578,
+   "peak_bytes": 1273574,
+   "nominal_bytes": 1250262
+  },
+  {
+   "group": "cms",
+   "stream": "movie",
+   "label": "Exact dict",
+   "time_s": 0.36675423899987436,
+   "throughput": 2727191.382238782,
+   "mem_bytes": 307881,
+   "peak_bytes": 330900,
+   "nominal_bytes": null
+  },
+  {
+   "group": "cms",
+   "stream": "movie",
+   "label": "CMS w=2048 d=1",
+   "time_s": 1.0007781009999235,
+   "throughput": 999431.3414738444,
+   "mem_bytes": 9287,
+   "peak_bytes": 32345,
+   "nominal_bytes": 8192
+  },
+  {
+   "group": "cms",
+   "stream": "movie",
+   "label": "CMS w=2048 d=2",
+   "time_s": 1.1406148650000887,
+   "throughput": 876903.3533504951,
+   "mem_bytes": 18019,
+   "peak_bytes": 41077,
+   "nominal_bytes": 16384
+  },
+  {
+   "group": "cms",
+   "stream": "movie",
+   "label": "CMS w=2048 d=4",
+   "time_s": 1.4242855229999805,
+   "throughput": 702253.1534921834,
+   "mem_bytes": 35547,
+   "peak_bytes": 58605,
+   "nominal_bytes": 32768
+  },
+  {
+   "group": "cms",
+   "stream": "movie",
+   "label": "CMS w=2048 d=8",
+   "time_s": 2.5506467539998994,
+   "throughput": 392139.3656065788,
+   "mem_bytes": 70723,
+   "peak_bytes": 93781,
+   "nominal_bytes": 65536
+  },
+  {
+   "group": "cms",
+   "stream": "movie",
+   "label": "CMS-CU w=2048 d=4",
+   "time_s": 2.156853516999945,
+   "throughput": 463735.24771920126,
+   "mem_bytes": 35507,
+   "peak_bytes": 58613,
+   "nominal_bytes": 32768
+  },
+  {
+   "group": "cms_ud",
+   "stream": "userday",
+   "label": "Exact dict",
+   "time_s": 0.6799623219999376,
+   "throughput": 1470977.0933456102,
+   "mem_bytes": 2146351,
+   "peak_bytes": 2525499,
+   "nominal_bytes": null
+  },
+  {
+   "group": "cms_ud",
+   "stream": "userday",
+   "label": "CMS w=2048 d=4",
+   "time_s": 1.6261535910000475,
+   "throughput": 615076.5865756224,
+   "mem_bytes": 35507,
+   "peak_bytes": 58616,
+   "nominal_bytes": 32768
+  },
+  {
+   "group": "hll",
+   "stream": "pair",
+   "label": "Exact set",
+   "time_s": 0.5868011889999707,
+   "throughput": 1704510.8611735448,
+   "mem_bytes": 83116353,
+   "peak_bytes": 83131275,
+   "nominal_bytes": null
+  },
+  {
+   "group": "hll",
+   "stream": "pair",
+   "label": "HLL p=8",
+   "time_s": 0.5667553480000151,
+   "throughput": 1764798.5211424476,
+   "mem_bytes": 716,
+   "peak_bytes": 23760,
+   "nominal_bytes": 256
+  },
+  {
+   "group": "hll",
+   "stream": "pair",
+   "label": "HLL p=12",
+   "time_s": 0.5341870060001384,
+   "throughput": 1872394.8519252094,
+   "mem_bytes": 4524,
+   "peak_bytes": 27568,
+   "nominal_bytes": 4096
+  },
+  {
+   "group": "hll",
+   "stream": "pair",
+   "label": "HLL p=14",
+   "time_s": 0.5951939760000187,
+   "throughput": 1680475.677394908,
+   "mem_bytes": 16748,
+   "peak_bytes": 39792,
+   "nominal_bytes": 16384
+  },
+  {
+   "group": "hll",
+   "stream": "pair",
+   "label": "HLL p=16",
+   "time_s": 0.6000532479999947,
+   "throughput": 1666867.0711036779,
+   "mem_bytes": 65860,
+   "peak_bytes": 88904,
+   "nominal_bytes": 65536
+  }
+ ],
+ "query": [
+  {
+   "label": "Bloom p=1%",
+   "pos_qps": 709932.8069189033,
+   "neg_qps": 1547451.9007072758,
+   "pos_hit": 1.0,
+   "neg_hit": 0.00996
+  },
+  {
+   "label": "Exact set",
+   "pos_qps": 4333567.894900038,
+   "neg_qps": 6126160.807929469,
+   "pos_hit": 1.0,
+   "neg_hit": 0.0
+  }
+ ],
+ "reservoir": [
+  {
+   "k": 1000,
+   "label": "Algorithm R",
+   "time_s": 0.49331710000001294,
+   "mem_bytes": 220281
+  },
+  {
+   "k": 1000,
+   "label": "Algorithm L",
+   "time_s": 0.23351749800008292,
+   "mem_bytes": 220341
+  },
+  {
+   "k": 10000,
+   "label": "Algorithm R",
+   "time_s": 0.5807733860001463,
+   "mem_bytes": 2198751
+  },
+  {
+   "k": 10000,
+   "label": "Algorithm L",
+   "time_s": 0.2742324670000471,
+   "mem_bytes": 2198517
+  },
+  {
+   "k": 1000,
+   "label": "Full load + random.sample",
+   "time_s": 0.34737001000007695,
+   "mem_bytes": 219826263
+  }
+ ],
+ "hll_count": [
+  {
+   "p": 8,
+   "ms": 0.02647420000130296
+  },
+  {
+   "p": 12,
+   "ms": 0.2564949499969771
+  },
+  {
+   "p": 14,
+   "ms": 1.1176553999916905
+  },
+  {
+   "p": 16,
+   "ms": 3.679823549998673
+  }
+ ],
+ "reservoir_baseline": 0.1957751779998489
+}
